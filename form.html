@@ -1,0 +1,68 @@
+<html>
+<head>
+<title>My Web Information</title>
+</head>
+
+<body>
+<h2>FEEDBACK FORM</h2>
+<form onsubmit="senddata()">
+<label>Enter Your Name</label>
+<input type="text" id="name" required placeholder="Enter your full name" ><br>
+<label>Enter Your Email</label>
+<input type="email" id="email" required placeholder="ask@anything.com" ><br>
+<label>Password</label>
+<input type="password"><br>
+<label>Age</label>
+<input type="number"><br>
+<label>Date of Birth</birth>
+<input type="date"><br>
+<label>Preferred Color</label>
+<input type="color"><br>
+<label>Starting time</label>
+<input type="time"><br>
+<label>Upload Proof</label>
+<input type="file"><br>
+
+<p>Jantina</p>
+<input type="radio"name="sex">
+<label>Lelaki</label>
+<input type="radio"name="sex">
+<label>Perempuan</label> 
+<input type="radio"name="sex">
+<label>Not Prefer To Say</label><br>
+
+<p>Mobile Plan</p>
+<input type="checkbox" name ="plan">
+<label>Unlimited</label>
+<input type="checkbox" name ="plan">
+<label>Add-on International</label>
+<input type="checkbox" name ="plan">
+<label>Secondary Line</label>
+<input type="checkbox" name ="plan">
+<label>None</label><br>
+
+<label>Choice of Transport</label>
+<select name="transport">
+<option>Own Car</option>
+<option>Public Transport</option>
+<option>Fly</option>
+<option>Briskwalk</option>
+<option>Others</option>
+</select>
+
+<button type="submit">HANTAR</button>
+<button type="reset">RESET</button>
+</form>
+<script>
+	function senddata(){
+	var nama=document.getElementById("name").
+	value;
+	var email=document.getElementById("email").
+	value;
+	alert("Thank You " +nama+ " for your info, we will contact you in " + email);
+	}
+	
+</script>
+</form>
+</body>
+</html>
